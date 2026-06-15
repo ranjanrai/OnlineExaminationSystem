@@ -1,0 +1,12 @@
+com\oes\controller\LoginServlet.class
+com\oes\controller\TakeExamServlet.class
+com\oes\controller\RegisterServlet.class
+com\oes\controller\TeacherExamServlet.class
+com\oes\controller\AdminUserServlet.class
+com\oes\controller\AiStudyAssistantServlet.class
+com\oes\util\SessionUtil.class
+com\oes\controller\TeacherQuestionServlet.class
+com\oes\controller\DashboardServlet.class
+com\oes\controller\LogoutServlet.class
+com\oes\util\DBConnection.class
+com\oes\util\PasswordUtil.class
